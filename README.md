@@ -19,10 +19,10 @@ balance inquiry, and viewing account details.
 
 ## Project Structure
 Bank_Management_System_Python :
-main.py        # Entry point of the application
-bank.py        # Bank class handling multiple accounts
-account.py     # Account class representing a single account
-README.md      # Project documentation
+- main.py : Entry point of the application
+- bank.py : Bank class handling multiple accounts
+- account.py : Account class representing a single account
+- README.md  : Project documentation
 
 ## Workflow of the Project
 1. The program starts execution from main.py.
